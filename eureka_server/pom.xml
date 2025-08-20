@@ -8,11 +8,11 @@
 		<version>3.5.4</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
-	<groupId>com.example</groupId>
+	<groupId>com.ms_example</groupId>
 	<artifactId>eureka_server</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>eureka_server</name>
-	<description>Eureka Server</description>
+	<description>Eureka server</description>
 	<url/>
 	<licenses>
 		<license/>

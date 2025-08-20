@@ -1,4 +1,4 @@
-package com.example.simple_microservice;
+package com.ms_example.simple_microservice;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

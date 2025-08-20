@@ -1,4 +1,4 @@
-package com.example.eureka_server;
+package com.ms_example.eureka_server;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

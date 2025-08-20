@@ -1,10 +1,10 @@
-package com.example.gateway_server;
+package com.ms_example.simple_microservice;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class GatewayServerApplicationTests {
+class SimpleMicroserviceApplicationTests {
 
 	@Test
 	void contextLoads() {
